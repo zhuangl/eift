@@ -1,0 +1,1 @@
+const e=document.getElementById("home-field"),i=e.querySelectorAll('input[name="field-origin"]');function t(){i.forEach(({checked:n,value:o})=>{e.querySelector('[data-direction="'+o+'"]').classList.toggle("chosen",n),e.querySelector('[data-effect="'+o+'"]').hidden=!n})}e.addEventListener("change",t);window.addEventListener("pageshow",t);t();
